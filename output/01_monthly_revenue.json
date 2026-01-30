@@ -1,0 +1,105 @@
+{
+    "meta": "Monthly Revenue (BRL) and Growth Rate Trends (Decimal format: 0.05 = 5% growth)",
+    "data": [
+        {
+            "month": "2017-01-01T00:00:00.000",
+            "total_revenue": 127545.67,
+            "monthly_growth": null
+        },
+        {
+            "month": "2017-02-01T00:00:00.000",
+            "total_revenue": 271298.65,
+            "monthly_growth": 1.1270706407
+        },
+        {
+            "month": "2017-03-01T00:00:00.000",
+            "total_revenue": 414369.39,
+            "monthly_growth": 0.527355149
+        },
+        {
+            "month": "2017-04-01T00:00:00.000",
+            "total_revenue": 390952.18,
+            "monthly_growth": -0.0565128858
+        },
+        {
+            "month": "2017-05-01T00:00:00.000",
+            "total_revenue": 567066.73,
+            "monthly_growth": 0.450475938
+        },
+        {
+            "month": "2017-06-01T00:00:00.000",
+            "total_revenue": 490225.6,
+            "monthly_growth": -0.1355063274
+        },
+        {
+            "month": "2017-07-01T00:00:00.000",
+            "total_revenue": 566403.93,
+            "monthly_growth": 0.1553944347
+        },
+        {
+            "month": "2017-08-01T00:00:00.000",
+            "total_revenue": 646000.61,
+            "monthly_growth": 0.1405298865
+        },
+        {
+            "month": "2017-09-01T00:00:00.000",
+            "total_revenue": 701169.99,
+            "monthly_growth": 0.0854014364
+        },
+        {
+            "month": "2017-10-01T00:00:00.000",
+            "total_revenue": 751140.27,
+            "monthly_growth": 0.0712669976
+        },
+        {
+            "month": "2017-11-01T00:00:00.000",
+            "total_revenue": 1153528.05,
+            "monthly_growth": 0.5357025792
+        },
+        {
+            "month": "2017-12-01T00:00:00.000",
+            "total_revenue": 843199.17,
+            "monthly_growth": -0.2690258637
+        },
+        {
+            "month": "2018-01-01T00:00:00.000",
+            "total_revenue": 1078606.86,
+            "monthly_growth": 0.2791839679
+        },
+        {
+            "month": "2018-02-01T00:00:00.000",
+            "total_revenue": 966510.88,
+            "monthly_growth": -0.1039266337
+        },
+        {
+            "month": "2018-03-01T00:00:00.000",
+            "total_revenue": 1120678.0,
+            "monthly_growth": 0.1595089338
+        },
+        {
+            "month": "2018-04-01T00:00:00.000",
+            "total_revenue": 1132933.95,
+            "monthly_growth": 0.0109361922
+        },
+        {
+            "month": "2018-05-01T00:00:00.000",
+            "total_revenue": 1128836.69,
+            "monthly_growth": -0.0036165039
+        },
+        {
+            "month": "2018-06-01T00:00:00.000",
+            "total_revenue": 1012090.68,
+            "monthly_growth": -0.1034215233
+        },
+        {
+            "month": "2018-07-01T00:00:00.000",
+            "total_revenue": 1027903.86,
+            "monthly_growth": 0.0156242719
+        },
+        {
+            "month": "2018-08-01T00:00:00.000",
+            "total_revenue": 985414.28,
+            "monthly_growth": -0.0413361421
+        }
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "meta": "RFM Behavior Segmentation Counts. Definitions: 'Loyal Active User' (Recency < 90 days, Frequency > 1); 'Churned' (Recency > 365 days); 'Standard' (Everyone else).",
+    "data": [
+        {
+            "behavior_segment": "Standard",
+            "count": 65779
+        },
+        {
+            "behavior_segment": "Churned",
+            "count": 27291
+        },
+        {
+            "behavior_segment": "Loyal Active User",
+            "count": 287
+        }
+    ]
+}

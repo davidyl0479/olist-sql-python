@@ -1,0 +1,105 @@
+{
+    "meta": "3-Month Rolling Revenue Average",
+    "data": [
+        {
+            "month": "2017-01-01T00:00:00.000",
+            "total_revenue": 127545.67,
+            "moving_avg_revenue": 127545.67
+        },
+        {
+            "month": "2017-02-01T00:00:00.000",
+            "total_revenue": 271298.65,
+            "moving_avg_revenue": 199422.16
+        },
+        {
+            "month": "2017-03-01T00:00:00.000",
+            "total_revenue": 414369.39,
+            "moving_avg_revenue": 271071.2366666667
+        },
+        {
+            "month": "2017-04-01T00:00:00.000",
+            "total_revenue": 390952.18,
+            "moving_avg_revenue": 358873.4066666667
+        },
+        {
+            "month": "2017-05-01T00:00:00.000",
+            "total_revenue": 567066.73,
+            "moving_avg_revenue": 457462.7666666667
+        },
+        {
+            "month": "2017-06-01T00:00:00.000",
+            "total_revenue": 490225.6,
+            "moving_avg_revenue": 482748.17
+        },
+        {
+            "month": "2017-07-01T00:00:00.000",
+            "total_revenue": 566403.93,
+            "moving_avg_revenue": 541232.0866666667
+        },
+        {
+            "month": "2017-08-01T00:00:00.000",
+            "total_revenue": 646000.61,
+            "moving_avg_revenue": 567543.38
+        },
+        {
+            "month": "2017-09-01T00:00:00.000",
+            "total_revenue": 701169.99,
+            "moving_avg_revenue": 637858.1766666666
+        },
+        {
+            "month": "2017-10-01T00:00:00.000",
+            "total_revenue": 751140.27,
+            "moving_avg_revenue": 699436.9566666667
+        },
+        {
+            "month": "2017-11-01T00:00:00.000",
+            "total_revenue": 1153528.05,
+            "moving_avg_revenue": 868612.77
+        },
+        {
+            "month": "2017-12-01T00:00:00.000",
+            "total_revenue": 843199.17,
+            "moving_avg_revenue": 915955.83
+        },
+        {
+            "month": "2018-01-01T00:00:00.000",
+            "total_revenue": 1078606.86,
+            "moving_avg_revenue": 1025111.36
+        },
+        {
+            "month": "2018-02-01T00:00:00.000",
+            "total_revenue": 966510.88,
+            "moving_avg_revenue": 962772.3033333333
+        },
+        {
+            "month": "2018-03-01T00:00:00.000",
+            "total_revenue": 1120678.0,
+            "moving_avg_revenue": 1055265.2466666666
+        },
+        {
+            "month": "2018-04-01T00:00:00.000",
+            "total_revenue": 1132933.95,
+            "moving_avg_revenue": 1073374.2766666666
+        },
+        {
+            "month": "2018-05-01T00:00:00.000",
+            "total_revenue": 1128836.69,
+            "moving_avg_revenue": 1127482.88
+        },
+        {
+            "month": "2018-06-01T00:00:00.000",
+            "total_revenue": 1012090.68,
+            "moving_avg_revenue": 1091287.1066666667
+        },
+        {
+            "month": "2018-07-01T00:00:00.000",
+            "total_revenue": 1027903.86,
+            "moving_avg_revenue": 1056277.0766666667
+        },
+        {
+            "month": "2018-08-01T00:00:00.000",
+            "total_revenue": 985414.28,
+            "moving_avg_revenue": 1008469.6066666667
+        }
+    ]
+}

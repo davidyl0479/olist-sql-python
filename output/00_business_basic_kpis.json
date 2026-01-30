@@ -1,0 +1,11 @@
+{
+    "meta": "Key Performance Indicators (2017+). 'growth_rate_overall' is cumulative growth decimal ((Last-First)/First), e.g. 6.72 = 672%. Monetary values in BRL.",
+    "data": {
+        "total_revenue": 15375875.440000001,
+        "total_orders": 96211,
+        "average_order_value": 159.81411106838098,
+        "total_freight_value": 2192092.88,
+        "growth_rate_overall": 6.725972038094277,
+        "avg_monthly_growth": 0.1497423446402184
+    }
+}

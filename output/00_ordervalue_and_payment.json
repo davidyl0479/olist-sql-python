@@ -1,0 +1,35 @@
+{
+    "meta": "Order Value vs Payment Value Discrepancies. Threshold for discrepancy is absolute difference >= 0.50 BRL. Note: Comma-separated types (e.g. 'credit_card, voucher') are valid multi-payment orders.",
+    "data": {
+        "Credit Card, Debit Card": {
+            "Discrepancy (>= 0.5)": 0,
+            "Match (< 0.5)": 1,
+            "Total": 1
+        },
+        "Debit Card": {
+            "Discrepancy (>= 0.5)": 7,
+            "Match (< 0.5)": 1513,
+            "Total": 1520
+        },
+        "Voucher": {
+            "Discrepancy (>= 0.5)": 0,
+            "Match (< 0.5)": 1540,
+            "Total": 1540
+        },
+        "Credit Card, Voucher": {
+            "Discrepancy (>= 0.5)": 6,
+            "Match (< 0.5)": 2220,
+            "Total": 2226
+        },
+        "Boleto": {
+            "Discrepancy (>= 0.5)": 0,
+            "Match (< 0.5)": 19614,
+            "Total": 19614
+        },
+        "Credit Card": {
+            "Discrepancy (>= 0.5)": 242,
+            "Match (< 0.5)": 73522,
+            "Total": 73764
+        }
+    }
+}

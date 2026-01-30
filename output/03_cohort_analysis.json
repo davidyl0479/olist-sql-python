@@ -1,0 +1,1454 @@
+{
+    "meta": "Cohort Analysis Data. 'retention_rate' is a percentage (0-100 scale). Example: 0.28 means 0.28%, NOT 28%.",
+    "data": [
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 0.0,
+            "active_users": 718,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 1.0,
+            "active_users": 2,
+            "retention_rate": 0.28
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 2.0,
+            "active_users": 2,
+            "retention_rate": 0.28
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 3.0,
+            "active_users": 1,
+            "retention_rate": 0.14
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 4.0,
+            "active_users": 3,
+            "retention_rate": 0.42
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 5.0,
+            "active_users": 1,
+            "retention_rate": 0.14
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 6.0,
+            "active_users": 3,
+            "retention_rate": 0.42
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 7.0,
+            "active_users": 1,
+            "retention_rate": 0.14
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 8.0,
+            "active_users": 1,
+            "retention_rate": 0.14
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 10.0,
+            "active_users": 3,
+            "retention_rate": 0.42
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 11.0,
+            "active_users": 1,
+            "retention_rate": 0.14
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 12.0,
+            "active_users": 5,
+            "retention_rate": 0.7
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 13.0,
+            "active_users": 3,
+            "retention_rate": 0.42
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 14.0,
+            "active_users": 1,
+            "retention_rate": 0.14
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 15.0,
+            "active_users": 1,
+            "retention_rate": 0.14
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 16.0,
+            "active_users": 2,
+            "retention_rate": 0.28
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 17.0,
+            "active_users": 3,
+            "retention_rate": 0.42
+        },
+        {
+            "first_purchase_month": "2017-01-01T00:00:00.000",
+            "initial_users": 718,
+            "month_number": 19.0,
+            "active_users": 1,
+            "retention_rate": 0.14
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 0.0,
+            "active_users": 1628,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 1.0,
+            "active_users": 3,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 2.0,
+            "active_users": 5,
+            "retention_rate": 0.31
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 3.0,
+            "active_users": 2,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 4.0,
+            "active_users": 7,
+            "retention_rate": 0.43
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 5.0,
+            "active_users": 2,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 6.0,
+            "active_users": 4,
+            "retention_rate": 0.25
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 7.0,
+            "active_users": 3,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 8.0,
+            "active_users": 2,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 9.0,
+            "active_users": 3,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 10.0,
+            "active_users": 2,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 11.0,
+            "active_users": 5,
+            "retention_rate": 0.31
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 12.0,
+            "active_users": 2,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 13.0,
+            "active_users": 3,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 14.0,
+            "active_users": 2,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 15.0,
+            "active_users": 1,
+            "retention_rate": 0.06
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 16.0,
+            "active_users": 1,
+            "retention_rate": 0.06
+        },
+        {
+            "first_purchase_month": "2017-02-01T00:00:00.000",
+            "initial_users": 1628,
+            "month_number": 17.0,
+            "active_users": 3,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 0.0,
+            "active_users": 2503,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 1.0,
+            "active_users": 11,
+            "retention_rate": 0.44
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 2.0,
+            "active_users": 9,
+            "retention_rate": 0.36
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 3.0,
+            "active_users": 10,
+            "retention_rate": 0.4
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 4.0,
+            "active_users": 9,
+            "retention_rate": 0.36
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 5.0,
+            "active_users": 4,
+            "retention_rate": 0.16
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 6.0,
+            "active_users": 4,
+            "retention_rate": 0.16
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 7.0,
+            "active_users": 8,
+            "retention_rate": 0.32
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 8.0,
+            "active_users": 8,
+            "retention_rate": 0.32
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 9.0,
+            "active_users": 2,
+            "retention_rate": 0.08
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 10.0,
+            "active_users": 9,
+            "retention_rate": 0.36
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 11.0,
+            "active_users": 3,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 12.0,
+            "active_users": 5,
+            "retention_rate": 0.2
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 13.0,
+            "active_users": 3,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 14.0,
+            "active_users": 4,
+            "retention_rate": 0.16
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 15.0,
+            "active_users": 6,
+            "retention_rate": 0.24
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 16.0,
+            "active_users": 2,
+            "retention_rate": 0.08
+        },
+        {
+            "first_purchase_month": "2017-03-01T00:00:00.000",
+            "initial_users": 2503,
+            "month_number": 17.0,
+            "active_users": 3,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 0.0,
+            "active_users": 2257,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 1.0,
+            "active_users": 14,
+            "retention_rate": 0.62
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 2.0,
+            "active_users": 5,
+            "retention_rate": 0.22
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 3.0,
+            "active_users": 4,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 4.0,
+            "active_users": 6,
+            "retention_rate": 0.27
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 5.0,
+            "active_users": 6,
+            "retention_rate": 0.27
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 6.0,
+            "active_users": 8,
+            "retention_rate": 0.35
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 7.0,
+            "active_users": 7,
+            "retention_rate": 0.31
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 8.0,
+            "active_users": 7,
+            "retention_rate": 0.31
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 9.0,
+            "active_users": 4,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 10.0,
+            "active_users": 6,
+            "retention_rate": 0.27
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 11.0,
+            "active_users": 2,
+            "retention_rate": 0.09
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 12.0,
+            "active_users": 1,
+            "retention_rate": 0.04
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 13.0,
+            "active_users": 1,
+            "retention_rate": 0.04
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 14.0,
+            "active_users": 2,
+            "retention_rate": 0.09
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 15.0,
+            "active_users": 2,
+            "retention_rate": 0.09
+        },
+        {
+            "first_purchase_month": "2017-04-01T00:00:00.000",
+            "initial_users": 2257,
+            "month_number": 16.0,
+            "active_users": 3,
+            "retention_rate": 0.13
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 0.0,
+            "active_users": 3451,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 1.0,
+            "active_users": 16,
+            "retention_rate": 0.46
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 2.0,
+            "active_users": 16,
+            "retention_rate": 0.46
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 3.0,
+            "active_users": 10,
+            "retention_rate": 0.29
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 4.0,
+            "active_users": 10,
+            "retention_rate": 0.29
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 5.0,
+            "active_users": 11,
+            "retention_rate": 0.32
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 6.0,
+            "active_users": 14,
+            "retention_rate": 0.41
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 7.0,
+            "active_users": 5,
+            "retention_rate": 0.14
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 8.0,
+            "active_users": 9,
+            "retention_rate": 0.26
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 9.0,
+            "active_users": 9,
+            "retention_rate": 0.26
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 10.0,
+            "active_users": 9,
+            "retention_rate": 0.26
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 11.0,
+            "active_users": 12,
+            "retention_rate": 0.35
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 12.0,
+            "active_users": 8,
+            "retention_rate": 0.23
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 13.0,
+            "active_users": 1,
+            "retention_rate": 0.03
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 14.0,
+            "active_users": 6,
+            "retention_rate": 0.17
+        },
+        {
+            "first_purchase_month": "2017-05-01T00:00:00.000",
+            "initial_users": 3451,
+            "month_number": 15.0,
+            "active_users": 7,
+            "retention_rate": 0.2
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 0.0,
+            "active_users": 3037,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 1.0,
+            "active_users": 15,
+            "retention_rate": 0.49
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 2.0,
+            "active_users": 12,
+            "retention_rate": 0.4
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 3.0,
+            "active_users": 13,
+            "retention_rate": 0.43
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 4.0,
+            "active_users": 9,
+            "retention_rate": 0.3
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 5.0,
+            "active_users": 12,
+            "retention_rate": 0.4
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 6.0,
+            "active_users": 11,
+            "retention_rate": 0.36
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 7.0,
+            "active_users": 7,
+            "retention_rate": 0.23
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 8.0,
+            "active_users": 4,
+            "retention_rate": 0.13
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 9.0,
+            "active_users": 6,
+            "retention_rate": 0.2
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 10.0,
+            "active_users": 9,
+            "retention_rate": 0.3
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 11.0,
+            "active_users": 11,
+            "retention_rate": 0.36
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 12.0,
+            "active_users": 5,
+            "retention_rate": 0.16
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 13.0,
+            "active_users": 5,
+            "retention_rate": 0.16
+        },
+        {
+            "first_purchase_month": "2017-06-01T00:00:00.000",
+            "initial_users": 3037,
+            "month_number": 14.0,
+            "active_users": 7,
+            "retention_rate": 0.23
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 0.0,
+            "active_users": 3753,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 1.0,
+            "active_users": 20,
+            "retention_rate": 0.53
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 2.0,
+            "active_users": 13,
+            "retention_rate": 0.35
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 3.0,
+            "active_users": 9,
+            "retention_rate": 0.24
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 4.0,
+            "active_users": 11,
+            "retention_rate": 0.29
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 5.0,
+            "active_users": 8,
+            "retention_rate": 0.21
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 6.0,
+            "active_users": 12,
+            "retention_rate": 0.32
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 7.0,
+            "active_users": 4,
+            "retention_rate": 0.11
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 8.0,
+            "active_users": 7,
+            "retention_rate": 0.19
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 9.0,
+            "active_users": 10,
+            "retention_rate": 0.27
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 10.0,
+            "active_users": 8,
+            "retention_rate": 0.21
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 11.0,
+            "active_users": 11,
+            "retention_rate": 0.29
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 12.0,
+            "active_users": 5,
+            "retention_rate": 0.13
+        },
+        {
+            "first_purchase_month": "2017-07-01T00:00:00.000",
+            "initial_users": 3753,
+            "month_number": 13.0,
+            "active_users": 9,
+            "retention_rate": 0.24
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 0.0,
+            "active_users": 4057,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 1.0,
+            "active_users": 28,
+            "retention_rate": 0.69
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 2.0,
+            "active_users": 14,
+            "retention_rate": 0.35
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 3.0,
+            "active_users": 11,
+            "retention_rate": 0.27
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 4.0,
+            "active_users": 14,
+            "retention_rate": 0.35
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 5.0,
+            "active_users": 21,
+            "retention_rate": 0.52
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 6.0,
+            "active_users": 12,
+            "retention_rate": 0.3
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 7.0,
+            "active_users": 11,
+            "retention_rate": 0.27
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 8.0,
+            "active_users": 6,
+            "retention_rate": 0.15
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 9.0,
+            "active_users": 6,
+            "retention_rate": 0.15
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 10.0,
+            "active_users": 10,
+            "retention_rate": 0.25
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 11.0,
+            "active_users": 8,
+            "retention_rate": 0.2
+        },
+        {
+            "first_purchase_month": "2017-08-01T00:00:00.000",
+            "initial_users": 4057,
+            "month_number": 12.0,
+            "active_users": 5,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 0.0,
+            "active_users": 4005,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 1.0,
+            "active_users": 28,
+            "retention_rate": 0.7
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 2.0,
+            "active_users": 22,
+            "retention_rate": 0.55
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 3.0,
+            "active_users": 11,
+            "retention_rate": 0.27
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 4.0,
+            "active_users": 18,
+            "retention_rate": 0.45
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 5.0,
+            "active_users": 9,
+            "retention_rate": 0.22
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 6.0,
+            "active_users": 9,
+            "retention_rate": 0.22
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 7.0,
+            "active_users": 10,
+            "retention_rate": 0.25
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 8.0,
+            "active_users": 11,
+            "retention_rate": 0.27
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 9.0,
+            "active_users": 8,
+            "retention_rate": 0.2
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 10.0,
+            "active_users": 10,
+            "retention_rate": 0.25
+        },
+        {
+            "first_purchase_month": "2017-09-01T00:00:00.000",
+            "initial_users": 4005,
+            "month_number": 11.0,
+            "active_users": 3,
+            "retention_rate": 0.07
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 0.0,
+            "active_users": 4328,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 1.0,
+            "active_users": 31,
+            "retention_rate": 0.72
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 2.0,
+            "active_users": 11,
+            "retention_rate": 0.25
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 3.0,
+            "active_users": 4,
+            "retention_rate": 0.09
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 4.0,
+            "active_users": 10,
+            "retention_rate": 0.23
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 5.0,
+            "active_users": 9,
+            "retention_rate": 0.21
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 6.0,
+            "active_users": 9,
+            "retention_rate": 0.21
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 7.0,
+            "active_users": 16,
+            "retention_rate": 0.37
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 8.0,
+            "active_users": 12,
+            "retention_rate": 0.28
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 9.0,
+            "active_users": 8,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2017-10-01T00:00:00.000",
+            "initial_users": 4328,
+            "month_number": 10.0,
+            "active_users": 9,
+            "retention_rate": 0.21
+        },
+        {
+            "first_purchase_month": "2017-11-01T00:00:00.000",
+            "initial_users": 7061,
+            "month_number": 0.0,
+            "active_users": 7061,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-11-01T00:00:00.000",
+            "initial_users": 7061,
+            "month_number": 1.0,
+            "active_users": 40,
+            "retention_rate": 0.57
+        },
+        {
+            "first_purchase_month": "2017-11-01T00:00:00.000",
+            "initial_users": 7061,
+            "month_number": 2.0,
+            "active_users": 26,
+            "retention_rate": 0.37
+        },
+        {
+            "first_purchase_month": "2017-11-01T00:00:00.000",
+            "initial_users": 7061,
+            "month_number": 3.0,
+            "active_users": 12,
+            "retention_rate": 0.17
+        },
+        {
+            "first_purchase_month": "2017-11-01T00:00:00.000",
+            "initial_users": 7061,
+            "month_number": 4.0,
+            "active_users": 12,
+            "retention_rate": 0.17
+        },
+        {
+            "first_purchase_month": "2017-11-01T00:00:00.000",
+            "initial_users": 7061,
+            "month_number": 5.0,
+            "active_users": 13,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2017-11-01T00:00:00.000",
+            "initial_users": 7061,
+            "month_number": 6.0,
+            "active_users": 8,
+            "retention_rate": 0.11
+        },
+        {
+            "first_purchase_month": "2017-11-01T00:00:00.000",
+            "initial_users": 7061,
+            "month_number": 7.0,
+            "active_users": 13,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2017-11-01T00:00:00.000",
+            "initial_users": 7061,
+            "month_number": 8.0,
+            "active_users": 9,
+            "retention_rate": 0.13
+        },
+        {
+            "first_purchase_month": "2017-11-01T00:00:00.000",
+            "initial_users": 7061,
+            "month_number": 9.0,
+            "active_users": 4,
+            "retention_rate": 0.06
+        },
+        {
+            "first_purchase_month": "2017-12-01T00:00:00.000",
+            "initial_users": 5338,
+            "month_number": 0.0,
+            "active_users": 5338,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2017-12-01T00:00:00.000",
+            "initial_users": 5338,
+            "month_number": 1.0,
+            "active_users": 11,
+            "retention_rate": 0.21
+        },
+        {
+            "first_purchase_month": "2017-12-01T00:00:00.000",
+            "initial_users": 5338,
+            "month_number": 2.0,
+            "active_users": 15,
+            "retention_rate": 0.28
+        },
+        {
+            "first_purchase_month": "2017-12-01T00:00:00.000",
+            "initial_users": 5338,
+            "month_number": 3.0,
+            "active_users": 18,
+            "retention_rate": 0.34
+        },
+        {
+            "first_purchase_month": "2017-12-01T00:00:00.000",
+            "initial_users": 5338,
+            "month_number": 4.0,
+            "active_users": 14,
+            "retention_rate": 0.26
+        },
+        {
+            "first_purchase_month": "2017-12-01T00:00:00.000",
+            "initial_users": 5338,
+            "month_number": 5.0,
+            "active_users": 11,
+            "retention_rate": 0.21
+        },
+        {
+            "first_purchase_month": "2017-12-01T00:00:00.000",
+            "initial_users": 5338,
+            "month_number": 6.0,
+            "active_users": 9,
+            "retention_rate": 0.17
+        },
+        {
+            "first_purchase_month": "2017-12-01T00:00:00.000",
+            "initial_users": 5338,
+            "month_number": 7.0,
+            "active_users": 1,
+            "retention_rate": 0.02
+        },
+        {
+            "first_purchase_month": "2017-12-01T00:00:00.000",
+            "initial_users": 5338,
+            "month_number": 8.0,
+            "active_users": 10,
+            "retention_rate": 0.19
+        },
+        {
+            "first_purchase_month": "2018-01-01T00:00:00.000",
+            "initial_users": 6843,
+            "month_number": 0.0,
+            "active_users": 6843,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2018-01-01T00:00:00.000",
+            "initial_users": 6843,
+            "month_number": 1.0,
+            "active_users": 23,
+            "retention_rate": 0.34
+        },
+        {
+            "first_purchase_month": "2018-01-01T00:00:00.000",
+            "initial_users": 6843,
+            "month_number": 2.0,
+            "active_users": 25,
+            "retention_rate": 0.37
+        },
+        {
+            "first_purchase_month": "2018-01-01T00:00:00.000",
+            "initial_users": 6843,
+            "month_number": 3.0,
+            "active_users": 20,
+            "retention_rate": 0.29
+        },
+        {
+            "first_purchase_month": "2018-01-01T00:00:00.000",
+            "initial_users": 6843,
+            "month_number": 4.0,
+            "active_users": 20,
+            "retention_rate": 0.29
+        },
+        {
+            "first_purchase_month": "2018-01-01T00:00:00.000",
+            "initial_users": 6843,
+            "month_number": 5.0,
+            "active_users": 11,
+            "retention_rate": 0.16
+        },
+        {
+            "first_purchase_month": "2018-01-01T00:00:00.000",
+            "initial_users": 6843,
+            "month_number": 6.0,
+            "active_users": 12,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2018-01-01T00:00:00.000",
+            "initial_users": 6843,
+            "month_number": 7.0,
+            "active_users": 16,
+            "retention_rate": 0.23
+        },
+        {
+            "first_purchase_month": "2018-02-01T00:00:00.000",
+            "initial_users": 6288,
+            "month_number": 0.0,
+            "active_users": 6288,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2018-02-01T00:00:00.000",
+            "initial_users": 6288,
+            "month_number": 1.0,
+            "active_users": 22,
+            "retention_rate": 0.35
+        },
+        {
+            "first_purchase_month": "2018-02-01T00:00:00.000",
+            "initial_users": 6288,
+            "month_number": 2.0,
+            "active_users": 25,
+            "retention_rate": 0.4
+        },
+        {
+            "first_purchase_month": "2018-02-01T00:00:00.000",
+            "initial_users": 6288,
+            "month_number": 3.0,
+            "active_users": 19,
+            "retention_rate": 0.3
+        },
+        {
+            "first_purchase_month": "2018-02-01T00:00:00.000",
+            "initial_users": 6288,
+            "month_number": 4.0,
+            "active_users": 16,
+            "retention_rate": 0.25
+        },
+        {
+            "first_purchase_month": "2018-02-01T00:00:00.000",
+            "initial_users": 6288,
+            "month_number": 5.0,
+            "active_users": 14,
+            "retention_rate": 0.22
+        },
+        {
+            "first_purchase_month": "2018-02-01T00:00:00.000",
+            "initial_users": 6288,
+            "month_number": 6.0,
+            "active_users": 13,
+            "retention_rate": 0.21
+        },
+        {
+            "first_purchase_month": "2018-03-01T00:00:00.000",
+            "initial_users": 6775,
+            "month_number": 0.0,
+            "active_users": 6775,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2018-03-01T00:00:00.000",
+            "initial_users": 6775,
+            "month_number": 1.0,
+            "active_users": 27,
+            "retention_rate": 0.4
+        },
+        {
+            "first_purchase_month": "2018-03-01T00:00:00.000",
+            "initial_users": 6775,
+            "month_number": 2.0,
+            "active_users": 20,
+            "retention_rate": 0.3
+        },
+        {
+            "first_purchase_month": "2018-03-01T00:00:00.000",
+            "initial_users": 6775,
+            "month_number": 3.0,
+            "active_users": 20,
+            "retention_rate": 0.3
+        },
+        {
+            "first_purchase_month": "2018-03-01T00:00:00.000",
+            "initial_users": 6775,
+            "month_number": 4.0,
+            "active_users": 8,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2018-03-01T00:00:00.000",
+            "initial_users": 6775,
+            "month_number": 5.0,
+            "active_users": 8,
+            "retention_rate": 0.12
+        },
+        {
+            "first_purchase_month": "2018-04-01T00:00:00.000",
+            "initial_users": 6582,
+            "month_number": 0.0,
+            "active_users": 6582,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2018-04-01T00:00:00.000",
+            "initial_users": 6582,
+            "month_number": 1.0,
+            "active_users": 39,
+            "retention_rate": 0.59
+        },
+        {
+            "first_purchase_month": "2018-04-01T00:00:00.000",
+            "initial_users": 6582,
+            "month_number": 2.0,
+            "active_users": 20,
+            "retention_rate": 0.3
+        },
+        {
+            "first_purchase_month": "2018-04-01T00:00:00.000",
+            "initial_users": 6582,
+            "month_number": 3.0,
+            "active_users": 16,
+            "retention_rate": 0.24
+        },
+        {
+            "first_purchase_month": "2018-04-01T00:00:00.000",
+            "initial_users": 6582,
+            "month_number": 4.0,
+            "active_users": 9,
+            "retention_rate": 0.14
+        },
+        {
+            "first_purchase_month": "2018-05-01T00:00:00.000",
+            "initial_users": 6508,
+            "month_number": 0.0,
+            "active_users": 6508,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2018-05-01T00:00:00.000",
+            "initial_users": 6508,
+            "month_number": 1.0,
+            "active_users": 34,
+            "retention_rate": 0.52
+        },
+        {
+            "first_purchase_month": "2018-05-01T00:00:00.000",
+            "initial_users": 6508,
+            "month_number": 2.0,
+            "active_users": 17,
+            "retention_rate": 0.26
+        },
+        {
+            "first_purchase_month": "2018-05-01T00:00:00.000",
+            "initial_users": 6508,
+            "month_number": 3.0,
+            "active_users": 12,
+            "retention_rate": 0.18
+        },
+        {
+            "first_purchase_month": "2018-06-01T00:00:00.000",
+            "initial_users": 5879,
+            "month_number": 0.0,
+            "active_users": 5879,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2018-06-01T00:00:00.000",
+            "initial_users": 5879,
+            "month_number": 1.0,
+            "active_users": 25,
+            "retention_rate": 0.43
+        },
+        {
+            "first_purchase_month": "2018-06-01T00:00:00.000",
+            "initial_users": 5879,
+            "month_number": 2.0,
+            "active_users": 16,
+            "retention_rate": 0.27
+        },
+        {
+            "first_purchase_month": "2018-07-01T00:00:00.000",
+            "initial_users": 5949,
+            "month_number": 0.0,
+            "active_users": 5949,
+            "retention_rate": 100.0
+        },
+        {
+            "first_purchase_month": "2018-07-01T00:00:00.000",
+            "initial_users": 5949,
+            "month_number": 1.0,
+            "active_users": 31,
+            "retention_rate": 0.52
+        },
+        {
+            "first_purchase_month": "2018-08-01T00:00:00.000",
+            "initial_users": 6144,
+            "month_number": 0.0,
+            "active_users": 6144,
+            "retention_rate": 100.0
+        }
+    ]
+}

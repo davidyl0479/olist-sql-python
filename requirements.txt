@@ -1,0 +1,10 @@
+pandas
+sqlalchemy
+psycopg2-binary
+matplotlib
+seaborn
+geopandas
+requests
+python-dotenv
+openai
+Pillow

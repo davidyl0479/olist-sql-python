@@ -1,0 +1,60 @@
+{
+    "meta": "Revenue distribution by Intermediate Geographic Regions in SP. Strategic focus is on regional density. Municipality-level data is intentionally excluded.",
+    "data": [
+        {
+            "codarea": "3501",
+            "intermediate_region": "São Paulo",
+            "total_revenue": 3446368.68
+        },
+        {
+            "codarea": "3502",
+            "intermediate_region": "Sorocaba",
+            "total_revenue": 272221.65
+        },
+        {
+            "codarea": "3503",
+            "intermediate_region": "Bauru",
+            "total_revenue": 140893.92
+        },
+        {
+            "codarea": "3504",
+            "intermediate_region": "Marília",
+            "total_revenue": 115872.22
+        },
+        {
+            "codarea": "3505",
+            "intermediate_region": "Presidente Prudente",
+            "total_revenue": 85884.28
+        },
+        {
+            "codarea": "3506",
+            "intermediate_region": "Araçatuba",
+            "total_revenue": 76467.9
+        },
+        {
+            "codarea": "3507",
+            "intermediate_region": "São José do Rio Preto",
+            "total_revenue": 142272.82
+        },
+        {
+            "codarea": "3508",
+            "intermediate_region": "Ribeirão Preto",
+            "total_revenue": 212850.13
+        },
+        {
+            "codarea": "3509",
+            "intermediate_region": "Araraquara",
+            "total_revenue": 105043.42
+        },
+        {
+            "codarea": "3510",
+            "intermediate_region": "Campinas",
+            "total_revenue": 874539.46
+        },
+        {
+            "codarea": "3511",
+            "intermediate_region": "São José dos Campos",
+            "total_revenue": 268146.78
+        }
+    ]
+}

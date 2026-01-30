@@ -1,0 +1,21 @@
+
+========================================
+CONSTRUCTION LOG FOR C:\Users\david\Projects\SaaS_SQL_OlistEcom\draft_report.md
+========================================
+
+--- HOW THE REPORT WAS BUILT ---
+1) Extracted high-level KPIs to form the Executive Overview (total revenue, orders, AOV, freight share, cumulative growth).
+2) Grouped geospatial inputs into a single Geography section: national customer distribution (states) and intra-SP revenue density (intermediate regions).
+3) Created a Revenue Dynamics section using monthly revenue and 3-month rolling averages to call out inflection points and trend stability.
+4) Built a Customer Health section composed of RFM segmentation, monetary tertiles, and cohort retention heatmap to evaluate acquisition → retention performance.
+5) Added a Payments & Order Integrity subsection analysing payment-type discrepancy counts and operational risk.
+6) Aligned visuals to each analytical section and embedded the exact plot assets (maps, trend lines, cohort heatmap, RFM charts) to support assertions.
+7) Synthesized insights into prioritized operational recommendations and a concise conclusion focused on retention, logistics, and monetization levers.
+
+--- UNCERTAINTY FLAGS (REQUIRES REVIEW) ---
+1) Cohort cell counts for later months are small and produce noisy retention percentages — some month-over-month spikes may reflect low sample counts rather than structural changes.
+2) Monetary tertiles were created by NTILE on unique customers (counts equal across Bronze/Silver/Gold). The business interpretation of 'Gold' as a concentrated revenue driver is clear, but the exact customer overlap between monetary tiers and behavior segments (Loyal/Standard/Churned) is not directly enumerated.
+3) Payment-discrepancy logic treats multi-payment types as valid; some small-count categories (e.g., 'Credit Card, Debit Card' with Total = 1) limit operational conclusions for those combos.
+4) Freight economics are available only as an aggregate (R$2,192,092.88). Per-state or per-order freight ratios are not present, so implications about >30% freight in the Periphery are inferred from customer distribution and regional revenue density rather than explicit per-order freight data.
+5) Customer counts by state are clear, but the mapping between unique customers and total orders (repeat buyers vs unique buyers) is not directly provided, which introduces uncertainty when translating customer geography into order / GMV concentration.
+        

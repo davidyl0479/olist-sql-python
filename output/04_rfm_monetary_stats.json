@@ -1,0 +1,41 @@
+{
+    "meta": "RFM Monetary Statistics by Behavior Segment. Includes Box Plot stats (min, q25, median, q75, max) and Total Revenue. Definitions: 'Loyal Active User' (Recency < 90 days, Frequency > 1); 'Churned' (Recency > 365 days); 'Standard' (Everyone else).",
+    "data": [
+        {
+            "behavior_segment": "Churned",
+            "count": 27291.0,
+            "mean_monetary": 165.5003521307,
+            "std_dev": 246.3786453384,
+            "min_monetary": 10.07,
+            "q25_monetary": 62.59,
+            "median_monetary": 105.28,
+            "q75_monetary": 179.465,
+            "max_monetary": 13664.08,
+            "total_revenue": 4516670.11
+        },
+        {
+            "behavior_segment": "Loyal Active User",
+            "count": 287.0,
+            "mean_monetary": 322.8629965157,
+            "std_dev": 367.8313004798,
+            "min_monetary": 44.93,
+            "q25_monetary": 150.68,
+            "median_monetary": 237.83,
+            "q75_monetary": 369.91,
+            "max_monetary": 4655.91,
+            "total_revenue": 92661.68
+        },
+        {
+            "behavior_segment": "Standard",
+            "count": 65779.0,
+            "mean_monetary": 164.3857459067,
+            "std_dev": 216.3569217861,
+            "min_monetary": 9.59,
+            "q25_monetary": 63.1,
+            "median_monetary": 108.57,
+            "q75_monetary": 182.69,
+            "max_monetary": 7274.88,
+            "total_revenue": 10813129.98
+        }
+    ]
+}

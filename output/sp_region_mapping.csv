@@ -1,0 +1,646 @@
+city_name,city_name_normalized,intermediate_region
+Arujá,aruja,São Paulo
+Barueri,barueri,São Paulo
+Bertioga,bertioga,São Paulo
+Biritiba Mirim,biritiba mirim,São Paulo
+Caieiras,caieiras,São Paulo
+Cajamar,cajamar,São Paulo
+Carapicuíba,carapicuiba,São Paulo
+Cotia,cotia,São Paulo
+Cubatão,cubatao,São Paulo
+Diadema,diadema,São Paulo
+Embu das Artes,embu das artes,São Paulo
+Embu-Guaçu,embu-guacu,São Paulo
+Ferraz de Vasconcelos,ferraz de vasconcelos,São Paulo
+Francisco Morato,francisco morato,São Paulo
+Franco da Rocha,franco da rocha,São Paulo
+Guararema,guararema,São Paulo
+Guarujá,guaruja,São Paulo
+Guarulhos,guarulhos,São Paulo
+Itanhaém,itanhaem,São Paulo
+Itapecerica da Serra,itapecerica da serra,São Paulo
+Itapevi,itapevi,São Paulo
+Itaquaquecetuba,itaquaquecetuba,São Paulo
+Itariri,itariri,São Paulo
+Jandira,jandira,São Paulo
+Juquitiba,juquitiba,São Paulo
+Mairiporã,mairipora,São Paulo
+Mauá,maua,São Paulo
+Mogi das Cruzes,mogi das cruzes,São Paulo
+Mongaguá,mongagua,São Paulo
+Osasco,osasco,São Paulo
+Pedro de Toledo,pedro de toledo,São Paulo
+Peruíbe,peruibe,São Paulo
+Pirapora do Bom Jesus,pirapora do bom jesus,São Paulo
+Poá,poa,São Paulo
+Praia Grande,praia grande,São Paulo
+Ribeirão Pires,ribeirao pires,São Paulo
+Rio Grande da Serra,rio grande da serra,São Paulo
+Salesópolis,salesopolis,São Paulo
+Santa Isabel,santa isabel,São Paulo
+Santana de Parnaíba,santana de parnaiba,São Paulo
+Santo André,santo andre,São Paulo
+Santos,santos,São Paulo
+São Bernardo do Campo,sao bernardo do campo,São Paulo
+São Caetano do Sul,sao caetano do sul,São Paulo
+São Lourenço da Serra,sao lourenco da serra,São Paulo
+São Paulo,sao paulo,São Paulo
+São Vicente,sao vicente,São Paulo
+Suzano,suzano,São Paulo
+Taboão da Serra,taboao da serra,São Paulo
+Vargem Grande Paulista,vargem grande paulista,São Paulo
+Águas de Santa Bárbara,aguas de santa barbara,Sorocaba
+Alambari,alambari,Sorocaba
+Alumínio,aluminio,Sorocaba
+Angatuba,angatuba,Sorocaba
+Apiaí,apiai,Sorocaba
+Araçariguama,aracariguama,Sorocaba
+Araçoiaba da Serra,aracoiaba da serra,Sorocaba
+Arandu,arandu,Sorocaba
+Avaré,avare,Sorocaba
+Barão de Antonina,barao de antonina,Sorocaba
+Barra do Chapéu,barra do chapeu,Sorocaba
+Barra do Turvo,barra do turvo,Sorocaba
+Boituva,boituva,Sorocaba
+Bom Sucesso de Itararé,bom sucesso de itarare,Sorocaba
+Buri,buri,Sorocaba
+Cajati,cajati,Sorocaba
+Campina do Monte Alegre,campina do monte alegre,Sorocaba
+Cananéia,cananeia,Sorocaba
+Capão Bonito,capao bonito,Sorocaba
+Capela do Alto,capela do alto,Sorocaba
+Cerqueira César,cerqueira cesar,Sorocaba
+Cerquilho,cerquilho,Sorocaba
+Cesário Lange,cesario lange,Sorocaba
+Coronel Macedo,coronel macedo,Sorocaba
+Eldorado,eldorado,Sorocaba
+Guapiara,guapiara,Sorocaba
+Guareí,guarei,Sorocaba
+Iaras,iaras,Sorocaba
+Ibiúna,ibiuna,Sorocaba
+Iguape,iguape,Sorocaba
+Ilha Comprida,ilha comprida,Sorocaba
+Iperó,ipero,Sorocaba
+Iporanga,iporanga,Sorocaba
+Itaberá,itabera,Sorocaba
+Itaí,itai,Sorocaba
+Itaoca,itaoca,Sorocaba
+Itapetininga,itapetininga,Sorocaba
+Itapeva,itapeva,Sorocaba
+Itapirapuã Paulista,itapirapua paulista,Sorocaba
+Itaporanga,itaporanga,Sorocaba
+Itararé,itarare,Sorocaba
+Itu,itu,Sorocaba
+Jacupiranga,jacupiranga,Sorocaba
+Jumirim,jumirim,Sorocaba
+Juquiá,juquia,Sorocaba
+Mairinque,mairinque,Sorocaba
+Manduri,manduri,Sorocaba
+Miracatu,miracatu,Sorocaba
+Nova Campina,nova campina,Sorocaba
+Óleo,oleo,Sorocaba
+Paranapanema,paranapanema,Sorocaba
+Pariquera-Açu,pariquera-acu,Sorocaba
+Pereiras,pereiras,Sorocaba
+Piedade,piedade,Sorocaba
+Pilar do Sul,pilar do sul,Sorocaba
+Porangaba,porangaba,Sorocaba
+Porto Feliz,porto feliz,Sorocaba
+Quadra,quadra,Sorocaba
+Registro,registro,Sorocaba
+Ribeira,ribeira,Sorocaba
+Ribeirão Branco,ribeirao branco,Sorocaba
+Ribeirão Grande,ribeirao grande,Sorocaba
+Riversul,riversul,Sorocaba
+Salto,salto,Sorocaba
+Salto de Pirapora,salto de pirapora,Sorocaba
+São Miguel Arcanjo,sao miguel arcanjo,Sorocaba
+São Roque,sao roque,Sorocaba
+Sarapuí,sarapui,Sorocaba
+Sete Barras,sete barras,Sorocaba
+Sorocaba,sorocaba,Sorocaba
+Taguaí,taguai,Sorocaba
+Tapiraí,tapirai,Sorocaba
+Taquarituba,taquarituba,Sorocaba
+Taquarivaí,taquarivai,Sorocaba
+Tatuí,tatui,Sorocaba
+Tietê,tiete,Sorocaba
+Torre de Pedra,torre de pedra,Sorocaba
+Votorantim,votorantim,Sorocaba
+Agudos,agudos,Bauru
+Anhembi,anhembi,Bauru
+Arealva,arealva,Bauru
+Areiópolis,areiopolis,Bauru
+Avaí,avai,Bauru
+Balbinos,balbinos,Bauru
+Bariri,bariri,Bauru
+Barra Bonita,barra bonita,Bauru
+Bauru,bauru,Bauru
+Bocaina,bocaina,Bauru
+Bofete,bofete,Bauru
+Boracéia,boraceia,Bauru
+Borebi,borebi,Bauru
+Botucatu,botucatu,Bauru
+Brotas,brotas,Bauru
+Cabrália Paulista,cabralia paulista,Bauru
+Cafelândia,cafelandia,Bauru
+Conchas,conchas,Bauru
+Dois Córregos,dois corregos,Bauru
+Duartina,duartina,Bauru
+Guaiçara,guaicara,Bauru
+Guarantã,guaranta,Bauru
+Iacanga,iacanga,Bauru
+Igaraçu do Tietê,igaracu do tiete,Bauru
+Itaju,itaju,Bauru
+Itapuí,itapui,Bauru
+Itatinga,itatinga,Bauru
+Jaú,jau,Bauru
+Lençóis Paulista,lencois paulista,Bauru
+Lins,lins,Bauru
+Lucianópolis,lucianopolis,Bauru
+Macatuba,macatuba,Bauru
+Mineiros do Tietê,mineiros do tiete,Bauru
+Pardinho,pardinho,Bauru
+Paulistânia,paulistania,Bauru
+Pederneiras,pederneiras,Bauru
+Pirajuí,pirajui,Bauru
+Piratininga,piratininga,Bauru
+Pongaí,pongai,Bauru
+Pratânia,pratania,Bauru
+Presidente Alves,presidente alves,Bauru
+Promissão,promissao,Bauru
+Reginópolis,reginopolis,Bauru
+Sabino,sabino,Bauru
+São Manuel,sao manuel,Bauru
+Torrinha,torrinha,Bauru
+Ubirajara,ubirajara,Bauru
+Uru,uru,Bauru
+Álvaro de Carvalho,alvaro de carvalho,Marília
+Alvinlândia,alvinlandia,Marília
+Arco-Íris,arco-iris,Marília
+Assis,assis,Marília
+Bastos,bastos,Marília
+Bernardino de Campos,bernardino de campos,Marília
+Borá,bora,Marília
+Campos Novos Paulista,campos novos paulista,Marília
+Cândido Mota,candido mota,Marília
+Canitar,canitar,Marília
+Cruzália,cruzalia,Marília
+Echaporã,echapora,Marília
+Espírito Santo do Turvo,espirito santo do turvo,Marília
+Fartura,fartura,Marília
+Fernão,fernao,Marília
+Florínea,florinea,Marília
+Gália,galia,Marília
+Garça,garca,Marília
+Getulina,getulina,Marília
+Guaimbê,guaimbe,Marília
+Herculândia,herculandia,Marília
+Iacri,iacri,Marília
+Ibirarema,ibirarema,Marília
+Ipaussu,ipaussu,Marília
+Júlio Mesquita,julio mesquita,Marília
+Lupércio,lupercio,Marília
+Lutécia,lutecia,Marília
+Maracaí,maracai,Marília
+Marília,marilia,Marília
+Ocauçu,ocaucu,Marília
+Oriente,oriente,Marília
+Oscar Bressane,oscar bressane,Marília
+Ourinhos,ourinhos,Marília
+Palmital,palmital,Marília
+Paraguaçu Paulista,paraguacu paulista,Marília
+Parapuã,parapua,Marília
+Pedrinhas Paulista,pedrinhas paulista,Marília
+Piraju,piraju,Marília
+Platina,platina,Marília
+Pompéia,pompeia,Marília
+Queiroz,queiroz,Marília
+Quintana,quintana,Marília
+Ribeirão do Sul,ribeirao do sul,Marília
+Rinópolis,rinopolis,Marília
+Salto Grande,salto grande,Marília
+Santa Cruz do Rio Pardo,santa cruz do rio pardo,Marília
+São Pedro do Turvo,sao pedro do turvo,Marília
+Sarutaiá,sarutaia,Marília
+Tarumã,taruma,Marília
+Tejupá,tejupa,Marília
+Timburi,timburi,Marília
+Tupã,tupa,Marília
+Vera Cruz,vera cruz,Marília
+Chavantes,chavantes,Marília
+Adamantina,adamantina,Presidente Prudente
+Alfredo Marcondes,alfredo marcondes,Presidente Prudente
+Álvares Machado,alvares machado,Presidente Prudente
+Anhumas,anhumas,Presidente Prudente
+Caiabu,caiabu,Presidente Prudente
+Caiuá,caiua,Presidente Prudente
+Dracena,dracena,Presidente Prudente
+Emilianópolis,emilianopolis,Presidente Prudente
+Estrela do Norte,estrela do norte,Presidente Prudente
+Euclides da Cunha Paulista,euclides da cunha paulista,Presidente Prudente
+Flora Rica,flora rica,Presidente Prudente
+Flórida Paulista,florida paulista,Presidente Prudente
+Iepê,iepe,Presidente Prudente
+Indiana,indiana,Presidente Prudente
+Inúbia Paulista,inubia paulista,Presidente Prudente
+Irapuru,irapuru,Presidente Prudente
+João Ramalho,joao ramalho,Presidente Prudente
+Junqueirópolis,junqueiropolis,Presidente Prudente
+Lucélia,lucelia,Presidente Prudente
+Marabá Paulista,maraba paulista,Presidente Prudente
+Mariápolis,mariapolis,Presidente Prudente
+Martinópolis,martinopolis,Presidente Prudente
+Mirante do Paranapanema,mirante do paranapanema,Presidente Prudente
+Monte Castelo,monte castelo,Presidente Prudente
+Nantes,nantes,Presidente Prudente
+Narandiba,narandiba,Presidente Prudente
+Nova Guataporanga,nova guataporanga,Presidente Prudente
+Osvaldo Cruz,osvaldo cruz,Presidente Prudente
+Ouro Verde,ouro verde,Presidente Prudente
+Pacaembu,pacaembu,Presidente Prudente
+Panorama,panorama,Presidente Prudente
+Paulicéia,pauliceia,Presidente Prudente
+Piquerobi,piquerobi,Presidente Prudente
+Pirapozinho,pirapozinho,Presidente Prudente
+Pracinha,pracinha,Presidente Prudente
+Presidente Bernardes,presidente bernardes,Presidente Prudente
+Presidente Epitácio,presidente epitacio,Presidente Prudente
+Presidente Prudente,presidente prudente,Presidente Prudente
+Presidente Venceslau,presidente venceslau,Presidente Prudente
+Quatá,quata,Presidente Prudente
+Rancharia,rancharia,Presidente Prudente
+Regente Feijó,regente feijo,Presidente Prudente
+Ribeirão dos Índios,ribeirao dos indios,Presidente Prudente
+Rosana,rosana,Presidente Prudente
+Sagres,sagres,Presidente Prudente
+Salmourão,salmourao,Presidente Prudente
+Sandovalina,sandovalina,Presidente Prudente
+Santa Mercedes,santa mercedes,Presidente Prudente
+Santo Anastácio,santo anastacio,Presidente Prudente
+Santo Expedito,santo expedito,Presidente Prudente
+São João do Pau d'Alho,sao joao do pau d'alho,Presidente Prudente
+Taciba,taciba,Presidente Prudente
+Tarabai,tarabai,Presidente Prudente
+Teodoro Sampaio,teodoro sampaio,Presidente Prudente
+Tupi Paulista,tupi paulista,Presidente Prudente
+Alto Alegre,alto alegre,Araçatuba
+Andradina,andradina,Araçatuba
+Araçatuba,aracatuba,Araçatuba
+Auriflama,auriflama,Araçatuba
+Avanhandava,avanhandava,Araçatuba
+Barbosa,barbosa,Araçatuba
+Bento de Abreu,bento de abreu,Araçatuba
+Bilac,bilac,Araçatuba
+Birigui,birigui,Araçatuba
+Braúna,brauna,Araçatuba
+Brejo Alegre,brejo alegre,Araçatuba
+Buritama,buritama,Araçatuba
+Castilho,castilho,Araçatuba
+Clementina,clementina,Araçatuba
+Coroados,coroados,Araçatuba
+Gabriel Monteiro,gabriel monteiro,Araçatuba
+Gastão Vidigal,gastao vidigal,Araçatuba
+General Salgado,general salgado,Araçatuba
+Glicério,glicerio,Araçatuba
+Guaraçaí,guaracai,Araçatuba
+Guararapes,guararapes,Araçatuba
+Guzolândia,guzolandia,Araçatuba
+Ilha Solteira,ilha solteira,Araçatuba
+Itapura,itapura,Araçatuba
+Lavínia,lavinia,Araçatuba
+Lourdes,lourdes,Araçatuba
+Luiziânia,luiziania,Araçatuba
+Magda,magda,Araçatuba
+Mirandópolis,mirandopolis,Araçatuba
+Monções,moncoes,Araçatuba
+Murutinga do Sul,murutinga do sul,Araçatuba
+Nova Castilho,nova castilho,Araçatuba
+Nova Independência,nova independencia,Araçatuba
+Nova Luzitânia,nova luzitania,Araçatuba
+Penápolis,penapolis,Araçatuba
+Pereira Barreto,pereira barreto,Araçatuba
+Piacatu,piacatu,Araçatuba
+Rubiácea,rubiacea,Araçatuba
+Santo Antônio do Aracanguá,santo antonio do aracangua,Araçatuba
+Santópolis do Aguapeí,santopolis do aguapei,Araçatuba
+Sud Mennucci,sud mennucci,Araçatuba
+Turiúba,turiuba,Araçatuba
+Valparaíso,valparaiso,Araçatuba
+Zacarias,zacarias,Araçatuba
+Adolfo,adolfo,São José do Rio Preto
+Altair,altair,São José do Rio Preto
+Álvares Florence,alvares florence,São José do Rio Preto
+Américo de Campos,americo de campos,São José do Rio Preto
+Aparecida d'Oeste,aparecida d'oeste,São José do Rio Preto
+Ariranha,ariranha,São José do Rio Preto
+Aspásia,aspasia,São José do Rio Preto
+Bady Bassitt,bady bassitt,São José do Rio Preto
+Bálsamo,balsamo,São José do Rio Preto
+Cardoso,cardoso,São José do Rio Preto
+Catanduva,catanduva,São José do Rio Preto
+Catiguá,catigua,São José do Rio Preto
+Cedral,cedral,São José do Rio Preto
+Cosmorama,cosmorama,São José do Rio Preto
+Dirce Reis,dirce reis,São José do Rio Preto
+Dolcinópolis,dolcinopolis,São José do Rio Preto
+Elisiário,elisiario,São José do Rio Preto
+Embaúba,embauba,São José do Rio Preto
+Estrela d'Oeste,estrela d'oeste,São José do Rio Preto
+Fernandópolis,fernandopolis,São José do Rio Preto
+Fernando Prestes,fernando prestes,São José do Rio Preto
+Floreal,floreal,São José do Rio Preto
+Guapiaçu,guapiacu,São José do Rio Preto
+Guarani d'Oeste,guarani d'oeste,São José do Rio Preto
+Ibirá,ibira,São José do Rio Preto
+Icém,icem,São José do Rio Preto
+Indiaporã,indiapora,São José do Rio Preto
+Ipiguá,ipigua,São José do Rio Preto
+Irapuã,irapua,São José do Rio Preto
+Itajobi,itajobi,São José do Rio Preto
+Jaci,jaci,São José do Rio Preto
+Jales,jales,São José do Rio Preto
+José Bonifácio,jose bonifacio,São José do Rio Preto
+Macaubal,macaubal,São José do Rio Preto
+Macedônia,macedonia,São José do Rio Preto
+Marapoama,marapoama,São José do Rio Preto
+Marinópolis,marinopolis,São José do Rio Preto
+Mendonça,mendonca,São José do Rio Preto
+Meridiano,meridiano,São José do Rio Preto
+Mesópolis,mesopolis,São José do Rio Preto
+Mira Estrela,mira estrela,São José do Rio Preto
+Mirassol,mirassol,São José do Rio Preto
+Mirassolândia,mirassolandia,São José do Rio Preto
+Monte Aprazível,monte aprazivel,São José do Rio Preto
+Neves Paulista,neves paulista,São José do Rio Preto
+Nhandeara,nhandeara,São José do Rio Preto
+Nipoã,nipoa,São José do Rio Preto
+Nova Aliança,nova alianca,São José do Rio Preto
+Nova Canaã Paulista,nova canaa paulista,São José do Rio Preto
+Nova Granada,nova granada,São José do Rio Preto
+Novais,novais,São José do Rio Preto
+Novo Horizonte,novo horizonte,São José do Rio Preto
+Onda Verde,onda verde,São José do Rio Preto
+Orindiúva,orindiuva,São José do Rio Preto
+Ouroeste,ouroeste,São José do Rio Preto
+Palestina,palestina,São José do Rio Preto
+Palmares Paulista,palmares paulista,São José do Rio Preto
+Palmeira d'Oeste,palmeira d'oeste,São José do Rio Preto
+Paraíso,paraiso,São José do Rio Preto
+Paranapuã,paranapua,São José do Rio Preto
+Parisi,parisi,São José do Rio Preto
+Paulo de Faria,paulo de faria,São José do Rio Preto
+Pedranópolis,pedranopolis,São José do Rio Preto
+Pindorama,pindorama,São José do Rio Preto
+Pirangi,pirangi,São José do Rio Preto
+Planalto,planalto,São José do Rio Preto
+Poloni,poloni,São José do Rio Preto
+Pontalinda,pontalinda,São José do Rio Preto
+Pontes Gestal,pontes gestal,São José do Rio Preto
+Populina,populina,São José do Rio Preto
+Potirendaba,potirendaba,São José do Rio Preto
+Riolândia,riolandia,São José do Rio Preto
+Rubinéia,rubineia,São José do Rio Preto
+Sales,sales,São José do Rio Preto
+Santa Adélia,santa adelia,São José do Rio Preto
+Santa Albertina,santa albertina,São José do Rio Preto
+Santa Clara d'Oeste,santa clara d'oeste,São José do Rio Preto
+Santa Fé do Sul,santa fe do sul,São José do Rio Preto
+Santana da Ponte Pensa,santana da ponte pensa,São José do Rio Preto
+Santa Rita d'Oeste,santa rita d'oeste,São José do Rio Preto
+Santa Salete,santa salete,São José do Rio Preto
+São Francisco,sao francisco,São José do Rio Preto
+São João das Duas Pontes,sao joao das duas pontes,São José do Rio Preto
+São João de Iracema,sao joao de iracema,São José do Rio Preto
+São José do Rio Preto,sao jose do rio preto,São José do Rio Preto
+Sebastianópolis do Sul,sebastianopolis do sul,São José do Rio Preto
+Suzanápolis,suzanapolis,São José do Rio Preto
+Tabapuã,tabapua,São José do Rio Preto
+Tanabi,tanabi,São José do Rio Preto
+Três Fronteiras,tres fronteiras,São José do Rio Preto
+Turmalina,turmalina,São José do Rio Preto
+Ubarana,ubarana,São José do Rio Preto
+Uchoa,uchoa,São José do Rio Preto
+União Paulista,uniao paulista,São José do Rio Preto
+Urânia,urania,São José do Rio Preto
+Urupês,urupes,São José do Rio Preto
+Valentim Gentil,valentim gentil,São José do Rio Preto
+Vista Alegre do Alto,vista alegre do alto,São José do Rio Preto
+Vitória Brasil,vitoria brasil,São José do Rio Preto
+Votuporanga,votuporanga,São José do Rio Preto
+Altinópolis,altinopolis,Ribeirão Preto
+Aramina,aramina,Ribeirão Preto
+Barretos,barretos,Ribeirão Preto
+Barrinha,barrinha,Ribeirão Preto
+Batatais,batatais,Ribeirão Preto
+Bebedouro,bebedouro,Ribeirão Preto
+Brodowski,brodowski,Ribeirão Preto
+Buritizal,buritizal,Ribeirão Preto
+Cajobi,cajobi,Ribeirão Preto
+Cajuru,cajuru,Ribeirão Preto
+Cássia dos Coqueiros,cassia dos coqueiros,Ribeirão Preto
+Colina,colina,Ribeirão Preto
+Colômbia,colombia,Ribeirão Preto
+Cravinhos,cravinhos,Ribeirão Preto
+Cristais Paulista,cristais paulista,Ribeirão Preto
+Dumont,dumont,Ribeirão Preto
+Franca,franca,Ribeirão Preto
+Guaíra,guaira,Ribeirão Preto
+Guará,guara,Ribeirão Preto
+Guaraci,guaraci,Ribeirão Preto
+Guariba,guariba,Ribeirão Preto
+Guatapará,guatapara,Ribeirão Preto
+Igarapava,igarapava,Ribeirão Preto
+Ipuã,ipua,Ribeirão Preto
+Itirapuã,itirapua,Ribeirão Preto
+Ituverava,ituverava,Ribeirão Preto
+Jaborandi,jaborandi,Ribeirão Preto
+Jaboticabal,jaboticabal,Ribeirão Preto
+Jardinópolis,jardinopolis,Ribeirão Preto
+Jeriquara,jeriquara,Ribeirão Preto
+Luís Antônio,luis antonio,Ribeirão Preto
+Miguelópolis,miguelopolis,Ribeirão Preto
+Monte Alto,monte alto,Ribeirão Preto
+Monte Azul Paulista,monte azul paulista,Ribeirão Preto
+Morro Agudo,morro agudo,Ribeirão Preto
+Nuporanga,nuporanga,Ribeirão Preto
+Olímpia,olimpia,Ribeirão Preto
+Orlândia,orlandia,Ribeirão Preto
+Patrocínio Paulista,patrocinio paulista,Ribeirão Preto
+Pedregulho,pedregulho,Ribeirão Preto
+Pitangueiras,pitangueiras,Ribeirão Preto
+Pontal,pontal,Ribeirão Preto
+Pradópolis,pradopolis,Ribeirão Preto
+Restinga,restinga,Ribeirão Preto
+Ribeirão Corrente,ribeirao corrente,Ribeirão Preto
+Ribeirão Preto,ribeirao preto,Ribeirão Preto
+Rifaina,rifaina,Ribeirão Preto
+Sales Oliveira,sales oliveira,Ribeirão Preto
+Santa Cruz da Esperança,santa cruz da esperanca,Ribeirão Preto
+Santa Ernestina,santa ernestina,Ribeirão Preto
+Santa Rosa de Viterbo,santa rosa de viterbo,Ribeirão Preto
+Santo Antônio da Alegria,santo antonio da alegria,Ribeirão Preto
+São Joaquim da Barra,sao joaquim da barra,Ribeirão Preto
+São José da Bela Vista,sao jose da bela vista,Ribeirão Preto
+São Simão,sao simao,Ribeirão Preto
+Serra Azul,serra azul,Ribeirão Preto
+Serrana,serrana,Ribeirão Preto
+Sertãozinho,sertaozinho,Ribeirão Preto
+Severínia,severinia,Ribeirão Preto
+Taiaçu,taiacu,Ribeirão Preto
+Taiúva,taiuva,Ribeirão Preto
+Taquaral,taquaral,Ribeirão Preto
+Terra Roxa,terra roxa,Ribeirão Preto
+Viradouro,viradouro,Ribeirão Preto
+Américo Brasiliense,americo brasiliense,Araraquara
+Araraquara,araraquara,Araraquara
+Boa Esperança do Sul,boa esperanca do sul,Araraquara
+Borborema,borborema,Araraquara
+Cândido Rodrigues,candido rodrigues,Araraquara
+Descalvado,descalvado,Araraquara
+Dobrada,dobrada,Araraquara
+Dourado,dourado,Araraquara
+Gavião Peixoto,gaviao peixoto,Araraquara
+Ibaté,ibate,Araraquara
+Ibitinga,ibitinga,Araraquara
+Itápolis,itapolis,Araraquara
+Itirapina,itirapina,Araraquara
+Matão,matao,Araraquara
+Motuca,motuca,Araraquara
+Nova Europa,nova europa,Araraquara
+Pirassununga,pirassununga,Araraquara
+Porto Ferreira,porto ferreira,Araraquara
+Ribeirão Bonito,ribeirao bonito,Araraquara
+Rincão,rincao,Araraquara
+Santa Lúcia,santa lucia,Araraquara
+Santa Rita do Passa Quatro,santa rita do passa quatro,Araraquara
+São Carlos,sao carlos,Araraquara
+Tabatinga,tabatinga,Araraquara
+Taquaritinga,taquaritinga,Araraquara
+Trabiju,trabiju,Araraquara
+Aguaí,aguai,Campinas
+Águas da Prata,aguas da prata,Campinas
+Águas de Lindóia,aguas de lindoia,Campinas
+Águas de São Pedro,aguas de sao pedro,Campinas
+Americana,americana,Campinas
+Amparo,amparo,Campinas
+Analândia,analandia,Campinas
+Araras,araras,Campinas
+Artur Nogueira,artur nogueira,Campinas
+Atibaia,atibaia,Campinas
+Bom Jesus dos Perdões,bom jesus dos perdoes,Campinas
+Bragança Paulista,braganca paulista,Campinas
+Cabreúva,cabreuva,Campinas
+Caconde,caconde,Campinas
+Campinas,campinas,Campinas
+Campo Limpo Paulista,campo limpo paulista,Campinas
+Capivari,capivari,Campinas
+Casa Branca,casa branca,Campinas
+Charqueada,charqueada,Campinas
+Conchal,conchal,Campinas
+Cordeirópolis,cordeiropolis,Campinas
+Corumbataí,corumbatai,Campinas
+Cosmópolis,cosmopolis,Campinas
+Divinolândia,divinolandia,Campinas
+Elias Fausto,elias fausto,Campinas
+Engenheiro Coelho,engenheiro coelho,Campinas
+Espírito Santo do Pinhal,espirito santo do pinhal,Campinas
+Holambra,holambra,Campinas
+Hortolândia,hortolandia,Campinas
+Indaiatuba,indaiatuba,Campinas
+Ipeúna,ipeuna,Campinas
+Iracemápolis,iracemapolis,Campinas
+Itapira,itapira,Campinas
+Itatiba,itatiba,Campinas
+Itobi,itobi,Campinas
+Itupeva,itupeva,Campinas
+Jaguariúna,jaguariuna,Campinas
+Jarinu,jarinu,Campinas
+Joanópolis,joanopolis,Campinas
+Jundiaí,jundiai,Campinas
+Laranjal Paulista,laranjal paulista,Campinas
+Leme,leme,Campinas
+Limeira,limeira,Campinas
+Lindóia,lindoia,Campinas
+Louveira,louveira,Campinas
+Mococa,mococa,Campinas
+Mogi Guaçu,mogi guacu,Campinas
+Mogi Mirim,mogi mirim,Campinas
+Mombuca,mombuca,Campinas
+Monte Alegre do Sul,monte alegre do sul,Campinas
+Monte Mor,monte mor,Campinas
+Morungaba,morungaba,Campinas
+Nazaré Paulista,nazare paulista,Campinas
+Nova Odessa,nova odessa,Campinas
+Paulínia,paulinia,Campinas
+Pedra Bela,pedra bela,Campinas
+Pedreira,pedreira,Campinas
+Pinhalzinho,pinhalzinho,Campinas
+Piracaia,piracaia,Campinas
+Piracicaba,piracicaba,Campinas
+Rafard,rafard,Campinas
+Rio Claro,rio claro,Campinas
+Rio das Pedras,rio das pedras,Campinas
+Saltinho,saltinho,Campinas
+Santa Bárbara d'Oeste,santa barbara d'oeste,Campinas
+Santa Cruz da Conceição,santa cruz da conceicao,Campinas
+Santa Cruz das Palmeiras,santa cruz das palmeiras,Campinas
+Santa Gertrudes,santa gertrudes,Campinas
+Santa Maria da Serra,santa maria da serra,Campinas
+Santo Antônio de Posse,santo antonio de posse,Campinas
+Santo Antônio do Jardim,santo antonio do jardim,Campinas
+São João da Boa Vista,sao joao da boa vista,Campinas
+São José do Rio Pardo,sao jose do rio pardo,Campinas
+São Pedro,sao pedro,Campinas
+São Sebastião da Grama,sao sebastiao da grama,Campinas
+Serra Negra,serra negra,Campinas
+Socorro,socorro,Campinas
+Sumaré,sumare,Campinas
+Tambaú,tambau,Campinas
+Tapiratiba,tapiratiba,Campinas
+Tuiuti,tuiuti,Campinas
+Valinhos,valinhos,Campinas
+Vargem,vargem,Campinas
+Vargem Grande do Sul,vargem grande do sul,Campinas
+Várzea Paulista,varzea paulista,Campinas
+Vinhedo,vinhedo,Campinas
+Estiva Gerbi,estiva gerbi,Campinas
+Aparecida,aparecida,São José dos Campos
+Arapeí,arapei,São José dos Campos
+Areias,areias,São José dos Campos
+Bananal,bananal,São José dos Campos
+Caçapava,cacapava,São José dos Campos
+Cachoeira Paulista,cachoeira paulista,São José dos Campos
+Campos do Jordão,campos do jordao,São José dos Campos
+Canas,canas,São José dos Campos
+Caraguatatuba,caraguatatuba,São José dos Campos
+Cruzeiro,cruzeiro,São José dos Campos
+Cunha,cunha,São José dos Campos
+Guaratinguetá,guaratingueta,São José dos Campos
+Igaratá,igarata,São José dos Campos
+Ilhabela,ilhabela,São José dos Campos
+Jacareí,jacarei,São José dos Campos
+Jambeiro,jambeiro,São José dos Campos
+Lagoinha,lagoinha,São José dos Campos
+Lavrinhas,lavrinhas,São José dos Campos
+Lorena,lorena,São José dos Campos
+Monteiro Lobato,monteiro lobato,São José dos Campos
+Natividade da Serra,natividade da serra,São José dos Campos
+Paraibuna,paraibuna,São José dos Campos
+Pindamonhangaba,pindamonhangaba,São José dos Campos
+Piquete,piquete,São José dos Campos
+Potim,potim,São José dos Campos
+Queluz,queluz,São José dos Campos
+Redenção da Serra,redencao da serra,São José dos Campos
+Roseira,roseira,São José dos Campos
+Santa Branca,santa branca,São José dos Campos
+Santo Antônio do Pinhal,santo antonio do pinhal,São José dos Campos
+São Bento do Sapucaí,sao bento do sapucai,São José dos Campos
+São José do Barreiro,sao jose do barreiro,São José dos Campos
+São José dos Campos,sao jose dos campos,São José dos Campos
+São Luiz do Paraitinga,sao luiz do paraitinga,São José dos Campos
+São Sebastião,sao sebastiao,São José dos Campos
+Silveiras,silveiras,São José dos Campos
+Taubaté,taubate,São José dos Campos
+Tremembé,tremembe,São José dos Campos
+Ubatuba,ubatuba,São José dos Campos

@@ -1,0 +1,41 @@
+{
+    "meta": "RFM Monetary Segments Stats (Box Plot info included). Definitions: 'Bronze', 'Silver', 'Gold' are tertiles (33% quantiles) ordered by monetary value. Note: Counts are identical by design (NTILE(3) on unique customers).",
+    "data": [
+        {
+            "monetary_segment": "Bronze",
+            "count": 31119.0,
+            "mean_monetary": 49.9087441756,
+            "std_dev": 14.9601285894,
+            "min_monetary": 9.59,
+            "q25_monetary": 37.69,
+            "median_monetary": 50.1,
+            "q75_monetary": 63.055,
+            "max_monetary": 75.17,
+            "total_revenue": 1553110.21
+        },
+        {
+            "monetary_segment": "Gold",
+            "count": 31119.0,
+            "mean_monetary": 336.0244329831,
+            "std_dev": 327.717158705,
+            "min_monetary": 151.78,
+            "q25_monetary": 182.575,
+            "median_monetary": 231.27,
+            "q75_monetary": 351.845,
+            "max_monetary": 13664.08,
+            "total_revenue": 10456744.33
+        },
+        {
+            "monetary_segment": "Silver",
+            "count": 31119.0,
+            "mean_monetary": 109.6631392397,
+            "std_dev": 21.8391504453,
+            "min_monetary": 75.17,
+            "q25_monetary": 90.365,
+            "median_monetary": 107.78,
+            "q75_monetary": 127.905,
+            "max_monetary": 151.78,
+            "total_revenue": 3412607.23
+        }
+    ]
+}

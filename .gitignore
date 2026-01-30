@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+# output/ is NOT ignored for demo purposes
+
+# Data (Raw CSVs should not be committed)
+data/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Editor
+.vscode/
